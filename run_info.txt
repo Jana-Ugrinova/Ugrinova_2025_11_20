@@ -1,0 +1,7 @@
+Timestamp: 2025-11-20T13:51:31.732921
+Random source: https://www.reuters.com/world
+Script directory: c:\Users\thafu\Ugrinova_2025_11_20
+Python executable: C:\Users\thafu\Ugrinova_2025_11_20\venv\Scripts\python.exe
+Python version: 3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]
+Public IP: 195.39.44.178
+Local IP: 172.16.0.105
